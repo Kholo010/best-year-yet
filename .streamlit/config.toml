@@ -1,0 +1,43 @@
+# "One season, five steps" palette: warm paper, terracotta, rust, peach, sage, olive.
+
+[theme]
+base = "light"
+primaryColor = "#9C4E31"             # Rust: white button text passes AA (5.9:1)
+backgroundColor = "#F5EEE4"          # Cream paper
+secondaryBackgroundColor = "#EADCCB" # Sand (center blob)
+textColor = "#3B332B"                # Espresso
+linkColor = "#9C4E31"
+borderColor = "#D9C2A7"              # Dashed-circle tan
+codeBackgroundColor = "#EADCCB"
+codeTextColor = "#3B332B"
+
+redColor = "#9C4E31"
+orangeColor = "#B8653F"
+yellowColor = "#C08A3E"
+greenColor = "#5E6650"
+blueColor = "#5E6650"
+violetColor = "#8E9B7E"
+grayColor = "#7A6C5E"
+
+chartCategoricalColors = ["#B8653F", "#5E6650", "#E4BCA3", "#8E9B7E", "#9C4E31", "#7A6C5E"]
+chartSequentialColors = ["#F5EEE4", "#EADCCB", "#E4BCA3", "#D9A587", "#CC8C6A", "#B8653F", "#A9583A", "#9C4E31", "#7A3D26", "#5A2C1B"]
+
+dataframeBorderColor = "#D9C2A7"
+dataframeHeaderBackgroundColor = "#EADCCB"
+dataframeHeaderTextColor = "#3B332B"
+
+font = "Jost:https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap"
+headingFont = "'Cormorant Garamond':https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+metricValueFontWeight = 500
+baseRadius = "large"
+buttonRadius = "full"
+
+[theme.sidebar]
+backgroundColor = "#EADCCB"
+secondaryBackgroundColor = "#F5EEE4"
+codeBackgroundColor = "#F5EEE4"
+textColor = "#3B332B"
+borderColor = "#D9C2A7"
+primaryColor = "#9C4E31"
+linkColor = "#9C4E31"

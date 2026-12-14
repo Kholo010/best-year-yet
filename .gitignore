@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Tools
+.ruff_cache/
+.ty/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# App data (personal progress, written by the app)
+data/progress.json
